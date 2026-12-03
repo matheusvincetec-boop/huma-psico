@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E4A8C">
+<title>Huma Psico · Clínica-escola de psicologia</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<!-- ============ SITE PÚBLICO ============ -->
+<div id="landing" class="landing">
+  <header class="site">
+    <div class="cont bar">
+      <a class="logo-link" href="#topo" aria-label="Huma Psico, início"><img src="logo.svg" alt="Huma Psico" width="168" height="40"></a>
+      <nav class="lnav" aria-label="Seções do site">
+        <a href="#pacientes" class="on">Pacientes</a>
+        <a href="#clinica">Clínica</a>
+        <a href="#ensino">Ensino e Pesquisa</a>
+      </nav>
+      <div class="bar-r">
+        <button class="btn portal" type="button" data-portal="login">Portal do Paciente</button>
+        <button id="btn-busca" class="iconbtn" type="button" aria-label="Buscar atendimento">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="pacientes" class="l-hero">
+    <img class="art art-l" src="art/hero-esq.svg" alt="" width="340" height="380">
+    <img class="art art-r" src="art/hero-dir.svg" alt="" width="340" height="380">
+    <div id="topo" class="cont center">
+      <p class="eyebrow dk">Clínica-escola de psicologia</p>
+      <h1>Cuidar de pessoas começa por escutar.</h1>
+      <p class="lead">Agende, acompanhe seu tratamento e acesse seu prontuário com sigilo e respeito.</p>
+      <form id="quick" class="quick" autocomplete="off">
+        <h2>Agendamento Rápido</h2>
+        <div class="field">
+          <input id="q-atend" type="text" list="servicos" placeholder="Buscar atendimento (ex.: acolhimento)" aria-label="Buscar atendimento">
+          <datalist id="servicos"><option value="Acolhimento inicial"><option value="Psicoterapia individual"><option value="Orientação a famílias"><option value="Avaliação psicológica"></datalist>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </div>
+        <div class="field">
+          <select id="q-mod" aria-label="Período de preferência"><option value="">Período de preferência</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        </div>
+        <button class="btn full" type="submit">Agendar</button>
+        <p class="hint">Primeiro acesso? A clínica faz o seu cadastro e envia um convite por e-mail para você criar a sua senha.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="cont cards4" aria-label="Acesso rápido">
+    <button class="qc" type="button" data-portal="login">
+      <svg viewBox="0 0 52 52" width="54" height="54" fill="none" aria-hidden="true"><rect x="5" y="9" width="36" height="34" rx="6" fill="#E6F0FD" stroke="#0E4A8C" stroke-width="2.4"/><path d="M5 19h36" stroke="#0E4A8C" stroke-width="2.4"/><path d="M15 5v8M31 5v8" stroke="#0E4A8C" stroke-width="2.4" stroke-linecap="round"/><circle cx="38" cy="38" r="9" fill="#3FB27F" stroke="#fff" stroke-width="2"/><path d="M34 38l3 3 5-6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Agendamento<br>Online</span>
+    </button>
+    <button class="qc" type="button" data-portal="login">
+      <svg viewBox="0 0 52 52" width="54" height="54" fill="none" aria-hidden="true"><path d="M12 4h20l10 10v30a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z" fill="#E6F0FD" stroke="#0E4A8C" stroke-width="2.4" stroke-linejoin="round"/><path d="M32 4v10h10" stroke="#0E4A8C" stroke-width="2.4" stroke-linejoin="round"/><circle cx="25" cy="28" r="8" fill="#BFE6D3" stroke="#0E4A8C" stroke-width="2"/><path d="M25 28V20a8 8 0 0 1 8 8z" fill="#3FB27F"/><path d="M16 41h18" stroke="#0E4A8C" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Prontuário<br>e Exames</span>
+    </button>
+    <a class="qc" href="#clinica">
+      <svg viewBox="0 0 52 52" width="54" height="54" fill="none" aria-hidden="true"><rect x="8" y="14" width="22" height="30" rx="3" fill="#E6F0FD" stroke="#0E4A8C" stroke-width="2.4"/><rect x="28" y="24" width="16" height="20" rx="3" fill="#BCD7F6" stroke="#0E4A8C" stroke-width="2.4"/><path d="M14 22h4M22 22h4M14 30h4M22 30h4M34 32h4M34 38h4" stroke="#0E4A8C" stroke-width="2.4" stroke-linecap="round"/><path d="M19 6v8M15 10h8" stroke="#D4702F" stroke-width="3" stroke-linecap="round"/><path d="M4 46h44" stroke="#3FB27F" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>Nossa<br>Clínica</span>
+    </a>
+  </section>
+
+  <section id="servicos" class="cont news">
+    <h2 class="sec-t">Cuidado e Serviços</h2>
+    <div class="news-grid">
+      <article class="feat">
+        <img src="art/conversa.svg" alt="" width="220" height="143">
+        <div>
+          <p class="tag">SERVIÇOS · SAÚDE MENTAL</p>
+          <h3>Atendimento psicológico com sigilo e acompanhamento</h3>
+          <p>Acolhimento, psicoterapia e orientação por estudantes supervisionados e psicólogos, com o seu histórico registrado de forma segura.</p>
+          <button class="link" type="button" data-portal="login">Acessar o portal →</button>
+        </div>
+      </article>
+      <aside class="prog">
+        <h3>Programas de Cuidado</h3>
+        <div class="pi"><b>Acolhimento inicial</b><span>Primeira escuta e encaminhamento ao atendimento adequado.</span></div>
+        <div class="pi"><b>Psicoterapia individual</b><span>Acompanhamento contínuo, com supervisão de professores.</span></div>
+        <div class="pi"><b>Orientação a famílias</b><span>Apoio a quem cuida e convive com o paciente.</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="clinica" class="band">
+    <div class="cont">
+      <h2 class="sec-t">Para quem é o Huma Psico</h2>
+      <div class="three">
+        <div class="who-c">
+          <svg viewBox="0 0 52 52" width="48" height="48" fill="none" aria-hidden="true"><circle cx="26" cy="17" r="9" fill="#F7DCC8" stroke="#0E4A8C" stroke-width="2.4"/><path d="M9 46c1-11 8-16 17-16s16 5 17 16z" fill="#BCD7F6" stroke="#0E4A8C" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 41c-5-3-6-5-6-7 0-1.5 1.2-2.6 2.600-2.600 1.400 0 2.400.8 3.400 2 1-1.200 2-2 3.400-2 1.400 0 2.600 1.100 2.600 2.600 0 2-1 4-6 7z" fill="#D4702F"/></svg>
+          <h3>Pacientes</h3><p>Veja consultas, o status do seu tratamento, exames e o prontuário autorizado pela psicóloga responsável.</p>
+        </div>
+        <div class="who-c">
+          <svg viewBox="0 0 52 52" width="48" height="48" fill="none" aria-hidden="true"><path d="M4 20l22-10 22 10-22 10z" fill="#0E4A8C"/><path d="M13 26v10c0 4 6 8 13 8s13-4 13-8V26l-13 6z" fill="#BCD7F6" stroke="#0E4A8C" stroke-width="2.4" stroke-linejoin="round"/><path d="M46 21v14" stroke="#D4702F" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>Estudantes</h3><p>Registre anamneses e evoluções dos casos em que você está alocado, sempre com supervisão.</p>
+        </div>
+        <div class="who-c">
+          <svg viewBox="0 0 52 52" width="48" height="48" fill="none" aria-hidden="true"><path d="M10 12c0 14 5 22 16 22s16-8 16-22" stroke="#0E4A8C" stroke-width="3.6" stroke-linecap="round"/><path d="M26 18v28" stroke="#D4702F" stroke-width="3.6" stroke-linecap="round"/><circle cx="26" cy="9" r="4.2" fill="#D4702F"/></svg>
+          <h3>Psicólogos e supervisores</h3><p>Gerencie casos, agenda e autorizações, com um registro de cada acesso ao prontuário.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ensino" class="cont ensino">
+    <div class="ens-txt">
+      <p class="eyebrow dk">Ensino e pesquisa</p>
+      <h2 class="sec-t">Formação com responsabilidade e proteção de dados</h2>
+      <ul class="checks">
+        <li><b>Acesso por perfil.</b> Cada pessoa vê apenas os casos em que participa; a administração não lê dados clínicos.</li>
+        <li><b>Autorização do paciente.</b> O prontuário só é liberado ao paciente pela psicóloga responsável.</li>
+        <li><b>Rastreabilidade.</b> Cada visualização, edição e exportação do prontuário fica registrada.</li>
+      </ul>
+      <button class="btn" type="button" data-portal="login">Acesso de estudantes e profissionais</button>
+      
+    </div>
+    <img class="ens-art" src="art/ensino.svg" alt="" width="420" height="320">
+  </section>
+
+  <footer class="foot-site">
+    <div class="cont frow">
+      <img src="logo-branca.svg" alt="Huma Psico" width="168" height="40">
+      <p>Projeto acadêmico de prontuário eletrônico para clínica-escola de psicologia. Os textos desta página são ilustrativos.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============ PEDIDO DE AGENDAMENTO ============ -->
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <form id="f-ag" method="dialog" autocomplete="on">
+    <h2 id="dlg-t">Quase lá</h2>
+    <p class="hint" id="dlg-r"></p>
+    <label for="a-nome">Nome completo</label><input id="a-nome" type="text" required maxlength="120" autocomplete="name">
+    <label for="a-email">E-mail</label><input id="a-email" type="email" required autocomplete="email">
+    <label for="a-tel">Telefone</label><input id="a-tel" type="text" inputmode="tel" maxlength="30" autocomplete="tel">
+    <p class="hint">Não escreva dados clínicos aqui. Usamos estes dados só para retornar o seu contato (LGPD).</p>
+    <button class="btn full" type="submit">Enviar pedido</button>
+    <button class="btn ghost full" type="button" id="a-x" style="margin-top:10px">Cancelar</button>
+    <p id="a-msg" role="status" class="msg" hidden></p>
+  </form>
+</dialog>
+<script>
+const API=(window.API_BASE||'');
+document.querySelectorAll('[data-portal]').forEach(b=>b.addEventListener('click',()=>{location.href='painel.html'}));
+const dlg=document.getElementById('dlg'),msg=document.getElementById('a-msg');
+document.getElementById('btn-busca').onclick=()=>{document.getElementById('pacientes').scrollIntoView({behavior:'smooth'});document.getElementById('q-atend').focus({preventScroll:true})};
+document.getElementById('quick').addEventListener('submit',e=>{e.preventDefault();
+  const at=document.getElementById('q-atend').value.trim(),md=document.getElementById('q-mod').value;
+  document.getElementById('dlg-r').textContent='Atendimento: '+(at||'a definir')+' · Período: '+(md||'a definir');
+  msg.hidden=true;dlg.showModal()});
+document.getElementById('a-x').onclick=()=>dlg.close();
+document.getElementById('f-ag').addEventListener('submit',async e=>{e.preventDefault();
+  const g=i=>document.getElementById(i).value.trim(),at=g('q-atend'),md=document.getElementById('q-mod').value;
+  msg.hidden=false;msg.textContent='Enviando...';
+  try{const r=await fetch(API+'/api/contato',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:g('a-nome'),email:g('a-email'),telefone:g('a-tel'),assunto:'Agendamento',msg:'Pedido de agendamento. Atendimento: '+(at||'a definir')+'. Período: '+(md||'a definir')+'.'})});
+    const j=await r.json();if(!r.ok)throw new Error(j.erro||'Erro');
+    msg.textContent='Pedido enviado! A clínica entrará em contato.';e.target.reset();document.getElementById('quick').reset();setTimeout(()=>dlg.close(),1800)}
+  catch(x){msg.textContent=x.message&&x.message!=='Failed to fetch'?x.message:'Servidor indisponível ou iniciando. Tente novamente em 1 minuto.'}});
+</script>
+</body>
+</html>
